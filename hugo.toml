@@ -76,3 +76,6 @@ I'm passionate about AI, LLM security, and intelligent systems.<br><br>
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
+
+[params.analytics.google]
+  SiteVerificationTag = "cjC4VEVhizVJs7kXP0Xw1S2M5R9AXSrD1eONLc5Xs3Q"
