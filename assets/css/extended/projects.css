@@ -87,3 +87,15 @@ h2.pj-title { font-size: 24px; }
 @media (max-width: 720px) {
   .pj-featured, .pj-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Research ---------- */
+.rs-paper { padding: 4px 0 4px 16px; border-left: 3px solid var(--tertiary); margin: 8px 0 24px; }
+.rs-title { font-size: 20px; font-weight: 600; line-height: 1.4; color: var(--primary); }
+.rs-meta { font-size: 16px; color: var(--secondary); }
+.rs-meta b { color: var(--primary); font-weight: 500; }
+.rs-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 4px; font-size: 15px; }
+.rs-actions a { color: var(--secondary); text-decoration: underline; }
+.post-content ul.rs-list { margin: 4px 0 0; padding-left: 1.1rem; font-size: 17px; color: var(--content); }
+.post-content ul.rs-list li { margin-bottom: 2px; line-height: 1.6; }
+.rs-paper a { color: inherit; text-decoration: underline; text-decoration-color: var(--tertiary); text-underline-offset: 3px; }
+.rs-paper a:hover { text-decoration-color: currentColor; }

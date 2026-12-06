@@ -23,12 +23,8 @@ My research focused on the security of large language models. I'm also intereste
 
 ---
 
-## Experience
+## Work Experience
 
-- **[DeepCAT Lab](https://deeptricklab.github.io/), NYCU**, Research Assistant (2024 – 2026)<br>
-  Advisor: Dr. Tzer-Jen Wei<br>
-  Thesis: Semantic Disruption Attacks on LLMs via Invisible Character Injection<br>
-  Industry collaboration with ITRI: accelerating Stable Video Diffusion with cache-based methods
 - **ITRI**, Digital Twin Engineer Intern (2025)<br>
   AEB testing in the CARLA simulator
 - **SUNNET Technology**, Development Engineer Intern (2024)<br>
